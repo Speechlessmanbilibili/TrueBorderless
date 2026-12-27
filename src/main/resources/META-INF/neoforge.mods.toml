@@ -1,11 +1,13 @@
 modLoader = "javafml"
 loaderVersion = "[10,)"
 license = "${mod_license}"
+issueTrackerURL = "https://github.com/Speechlessmanbilibili/TrueBorderless/issues"
 
 [[mods]]
 modId = "${mod_id}"
 version = "${mod_version}"
 displayName = "${mod_name}"
+displayURL = "https://github.com/Speechlessmanbilibili/TrueBorderless"
 authors = "${mod_author}"
 description = '''
 True Windows Vulkan borderless fullscreen for Minecraft 26.3 using VK_EXT_full_screen_exclusive (VK_FULL_SCREEN_EXCLUSIVE_DISALLOWED_EXT) and exact 1:1 monitor dimensions without Mojang's +1 px width workaround.

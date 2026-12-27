@@ -86,6 +86,7 @@ test {
 }
 
 jar {
+    from('LICENSE', 'COPYING')
     manifest {
         attributes(
                 'Implementation-Title'  : rootProject.mod_name,
