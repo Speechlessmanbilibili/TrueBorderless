@@ -1,0 +1,8 @@
+{
+  "neoforge.screen.mods.info.description.trueborderless": "面向Minecraft 26.3的真无边框Vulkan全屏模组：通过VK_EXT_full_screen_exclusive（VK_FULL_SCREEN_EXCLUSIVE_DISALLOWED_EXT）禁止独占全屏提升，并成对移除原版+1 px窗口宽度偏移以实现严格1:1显示器分辨率。",
+  "trueborderless.mod.description": "面向Minecraft 26.3的真无边框Vulkan全屏模组：通过VK_EXT_full_screen_exclusive（VK_FULL_SCREEN_EXCLUSIVE_DISALLOWED_EXT）禁止独占全屏提升，并成对移除原版+1 px窗口宽度偏移以实现严格1:1显示器分辨率。",
+  "trueborderless.mod.name": "TrueBorderless（真无边框全屏）",
+  "trueborderless.status.active": "精确无边框全屏已生效（已禁止独占全屏提升）",
+  "trueborderless.status.exclusive_mode": "已遵循玩家设置让出独占全屏模式",
+  "trueborderless.status.fallback": "使用原版+1 px无边框全屏回退策略"
+}

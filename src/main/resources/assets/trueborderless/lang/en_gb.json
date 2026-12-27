@@ -1,0 +1,8 @@
+{
+  "neoforge.screen.mods.info.description.trueborderless": "True Windows Vulkan borderless fullscreen for Minecraft 26.3 using VK_EXT_full_screen_exclusive (VK_FULL_SCREEN_EXCLUSIVE_DISALLOWED_EXT) and exact 1:1 monitor dimensions, optimised to remove Mojang's +1 px width workaround.",
+  "trueborderless.mod.description": "True Windows Vulkan borderless fullscreen for Minecraft 26.3 using VK_EXT_full_screen_exclusive (VK_FULL_SCREEN_EXCLUSIVE_DISALLOWED_EXT) and exact 1:1 monitor dimensions, optimised to remove Mojang's +1 px width workaround.",
+  "trueborderless.mod.name": "TrueBorderless",
+  "trueborderless.status.active": "Exact borderless fullscreen active (exclusive promotion disallowed)",
+  "trueborderless.status.exclusive_mode": "Yielded to player-requested exclusive fullscreen mode",
+  "trueborderless.status.fallback": "Using vanilla +1 px borderless fullscreen fallback"
+}

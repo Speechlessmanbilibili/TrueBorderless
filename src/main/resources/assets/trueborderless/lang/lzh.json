@@ -1,0 +1,8 @@
+{
+  "neoforge.screen.mods.info.description.trueborderless": "為礦藝26.3所作真無框Vulkan全幕之模組：借VK_EXT_full_screen_exclusive（VK_FULL_SCREEN_EXCLUSIVE_DISALLOWED_EXT）禁獨佔全幕，並去原版+1 px廣度之偏，以得一比一之幕幅。",
+  "trueborderless.mod.description": "為礦藝26.3所作真無框Vulkan全幕之模組：借VK_EXT_full_screen_exclusive（VK_FULL_SCREEN_EXCLUSIVE_DISALLOWED_EXT）禁獨佔全幕，並去原版+1 px廣度之偏，以得一比一之幕幅。",
+  "trueborderless.mod.name": "真無框全幕（TrueBorderless）",
+  "trueborderless.status.active": "精確無框全幕既效（既禁獨佔全幕）",
+  "trueborderless.status.exclusive_mode": "已從戲者之設，讓出獨佔全幕",
+  "trueborderless.status.fallback": "沿用原版+1 px無框全幕之法"
+}
