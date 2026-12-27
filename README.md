@@ -1,12 +1,23 @@
+<div align="center">
+
+<img src="src/main/resources/trueborderless.png" width="128" height="128" alt="TrueBorderless Logo" />
+
 # TrueBorderless
+
+**面向 Minecraft 26.3（NeoForge，Java 25）的 Windows Vulkan 精确无边框全屏修复模组**
 
 [![Minecraft](https://img.shields.io/badge/Minecraft-26.3-62B47A?style=flat-square)](https://www.minecraft.net/)
 [![NeoForge](https://img.shields.io/badge/NeoForge-26.3.0.119%2B-F16436?style=flat-square)](https://neoforged.net/)
 [![Java](https://img.shields.io/badge/Java-25-ED8B00?style=flat-square)](https://adoptium.net/)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20Vulkan-0078D6?style=flat-square)](https://www.vulkan.org/)
+[![Build](https://img.shields.io/github/actions/workflow/status/Speechlessmanbilibili/TrueBorderless/build.yml?branch=main&style=flat-square&label=CI)](https://github.com/Speechlessmanbilibili/TrueBorderless/actions)
 [![License](https://img.shields.io/badge/License-LGPL--3.0--or--later-blue?style=flat-square)](LICENSE)
 
-面向 Minecraft 26.3（NeoForge，Java 25）的 Windows Vulkan 精确无边框全屏修复模组。
+**简体中文** | [English](README_EN.md)
+
+</div>
+
+---
 
 ## 背景与解决的问题
 
@@ -33,7 +44,7 @@
 ## 安装与验证
 
 1. 从 [Releases](https://github.com/Speechlessmanbilibili/TrueBorderless/releases) 下载发布包，或按下方步骤自行构建，得到 `trueborderless-26.3-0.1.0-neoforge.jar`。
-2. 将 JAR 文件放入客户端 `mods` 目录并启动游戏（无需安装任何前置模组，也无需额外配置）。
+2. 将 JAR 文件放入客户端 `mods` 目录并启动游戏（无需前置模组，也无需额外配置）。
 3. 进入游戏后，可在 `logs/latest.log` 中搜索 `[TrueBorderless]` 验证启用状态：若看到“Vulkan 设备已启用 `VK_KHR_get_surface_capabilities2` 与 `VK_EXT_full_screen_exclusive`，非独占无边框模式将使用精确显示器分辨率”，即表示已正常生效。
 
 ## 工作原理
@@ -46,7 +57,7 @@
 
 ## 兼容性
 
-- **模组兼容**：与 PhotonRT、Sodium、Iris、SuperResolution、Physics Mod Pro 及 NVIDIA Streamline（DLSS-G 多帧生成）等客户端渲染模组兼容共存。
+- **模组兼容**：与 PhotonRT（光子追踪）、Sodium、Iris、SuperResolution、Physics Mod Pro 及 NVIDIA Streamline（DLSS-G 多帧生成）等客户端渲染模组兼容共存。
 - **平台与后端边界**：本模组为纯客户端模组，仅在 Windows 平台的 Vulkan 非独占全屏模式下生效；Linux、macOS 或 OpenGL 后端下安全无副作用。
 
 ## 从源码构建与测试

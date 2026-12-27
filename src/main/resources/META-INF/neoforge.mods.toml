@@ -7,6 +7,7 @@ issueTrackerURL = "https://github.com/Speechlessmanbilibili/TrueBorderless/issue
 modId = "${mod_id}"
 version = "${mod_version}"
 displayName = "${mod_name}"
+logoFile = "trueborderless.png"
 displayURL = "https://github.com/Speechlessmanbilibili/TrueBorderless"
 authors = "${mod_author}"
 description = '''
