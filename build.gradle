@@ -1,0 +1,97 @@
+import org.gradle.internal.os.OperatingSystem
+
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version "${moddev_version}"
+}
+
+group = rootProject.mod_group
+version = "${rootProject.minecraft_version}-${rootProject.mod_version}-neoforge"
+
+base {
+    archivesName = "${rootProject.mod_archive_name}"
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 25
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        name = 'Sponge / Mixin'
+        url = 'https://repo.spongepowered.org/repository/maven-public/'
+    }
+    maven {
+        name = 'NeoForged'
+        url = 'https://maven.neoforged.net/releases/'
+    }
+}
+
+neoForge {
+    version = rootProject.neoforge_version
+
+    addModdingDependenciesTo(sourceSets.test)
+
+    mods {
+        "${rootProject.mod_id}" {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+def lwjglNatives = OperatingSystem.current().isWindows() ? 'natives-windows'
+        : OperatingSystem.current().isMacOsX() ? 'natives-macos'
+        : 'natives-linux'
+
+dependencies {
+    compileOnly "org.spongepowered:mixin:${rootProject.mixin_version}"
+    compileOnly "io.github.llamalad7:mixinextras-common:${rootProject.mixinextras_version}"
+
+    testImplementation "org.junit.jupiter:junit-jupiter:${rootProject.junit_version}"
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    testImplementation "org.lwjgl:lwjgl:${rootProject.lwjgl_version}"
+    testImplementation "org.lwjgl:lwjgl-vulkan:${rootProject.lwjgl_version}"
+    testRuntimeOnly "org.lwjgl:lwjgl:${rootProject.lwjgl_version}:${lwjglNatives}"
+    testRuntimeOnly 'org.slf4j:slf4j-simple:2.0.16'
+}
+
+processResources {
+    def props = [
+            mod_id           : rootProject.mod_id,
+            mod_name         : rootProject.mod_name,
+            mod_version      : rootProject.mod_version,
+            mod_author       : rootProject.mod_author,
+            mod_license      : rootProject.mod_license,
+            minecraft_version: rootProject.minecraft_version
+    ]
+    inputs.properties props
+    filesMatching(['META-INF/neoforge.mods.toml', '*.mixins.json']) {
+        expand props
+    }
+}
+
+test {
+    useJUnitPlatform()
+    jvmArgs '--enable-native-access=ALL-UNNAMED'
+    testLogging {
+        events 'passed', 'skipped', 'failed'
+    }
+}
+
+jar {
+    manifest {
+        attributes(
+                'Implementation-Title'  : rootProject.mod_name,
+                'Implementation-Version': rootProject.mod_version,
+                'Implementation-Vendor' : rootProject.mod_author,
+                'License'               : rootProject.mod_license
+        )
+    }
+}

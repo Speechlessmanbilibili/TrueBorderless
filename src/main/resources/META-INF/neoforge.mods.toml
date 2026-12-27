@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "[10,)"
+license = "${mod_license}"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "${mod_name}"
+authors = "${mod_author}"
+description = '''
+True Windows Vulkan borderless fullscreen for Minecraft 26.3 using VK_EXT_full_screen_exclusive (VK_FULL_SCREEN_EXCLUSIVE_DISALLOWED_EXT) and exact 1:1 monitor dimensions without Mojang's +1 px width workaround.
+'''
+
+[[mixins]]
+config = "trueborderless.mixins.json"
+
+[[dependencies.${mod_id}]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.3.0,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.${mod_id}]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.3,26.4)"
+ordering = "NONE"
+side = "CLIENT"
